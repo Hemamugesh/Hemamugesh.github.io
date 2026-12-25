@@ -795,3 +795,23 @@ a {
         margin: 25px auto;
     }
 }
+
+/* RESUME BUTTON POSITION */
+.resume-container {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+}
+
+/* RESUME BUTTON STYLE */
+.resume-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* SOCIAL LINKS SPACING */
+.social-links {
+    margin-top: 22px;
+}
